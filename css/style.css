@@ -770,7 +770,11 @@ footer a:hover { color: #C0BAB0; }
   .csi button:disabled { font-size: .91rem; padding: .22rem .12rem; width: 100%; }
 }
 
-.csi-map { margin: 2.4rem 0 0; }
+.csi-map { width: 80%; margin: 2.4rem auto 0; }
+.csi .csi-map h2 { text-align: center; }
+.csi-summary { font-size: 75%; margin-top: 1rem; line-height: 1.5; }
+.csi .csi-comparison { margin-top: 1.2rem; }
+.csi-accuracy { font-variant-numeric: lining-nums; }
 .csi-map h2 { color: #f4f1ea; font-size: clamp(1.35rem, 2.2vw, 1.65rem); line-height: 1.25; margin-bottom: 1rem; }
 .csi-map-panel { background: #fff; color: #243341; padding: 1.4% 1.4% 2%; }
 .csi-map-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem; }
@@ -781,6 +785,7 @@ footer a:hover { color: #C0BAB0; }
 .csi-map li { display: flex; align-items: center; line-height: 1.25; }
 .csi-map li::before { content: ""; background: var(--crop); width: .86em; height: .86em; flex: none; margin-right: .5em; }
 @media (max-width: 640px) {
+  .csi-map { width: 100%; }
   .csi-map-pair { grid-template-columns: 1fr; gap: 1rem; }
   .csi-map ul { grid-template-columns: repeat(2, 1fr); margin: .6rem .45rem; font-size: .94rem; gap: .45rem; }
 }
