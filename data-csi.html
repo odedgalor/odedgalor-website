@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Caloric Suitability Index (CSI 2.0) – Oded Galor</title>
-  <link rel="stylesheet" href="css/style.css?v=20261228-6">
+  <link rel="stylesheet" href="css/style.css?v=20261228-7">
   <link rel="icon" href="favicon.png" type="image/png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KFW7MLCSVQ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-KFW7MLCSVQ");</script>
@@ -134,11 +134,21 @@
       <p style="margin-top: 1rem;"><a aria-disabled="true"><u>Galor and Özak (2027)</u></a> describe the construction of the Augmented Caloric Suitability Index (CSI <span class="csi-version">2.0</span>) and demonstrate how it improves upon CSI <span class="csi-version">1.0</span> in accounting for the historical composition of agriculture. They further establish that the water-adjusted index (CSI-WA) generates a grossly counterfactual geographical distribution of crops. In sharp contrast to the historical predominance of cereals, CSI-WA identifies onions as the world’s dominant crop prior to the Columbian Exchange, followed by carrots.</p>
     </section>
 
-    <figure class="csi-map">
-      <figcaption>The Predicted Geographical Distribution of Crop Groups in the Pre-1500 Era (CSI <span class="csi-version">2.0</span>)</figcaption>
+    <section class="csi-map" aria-labelledby="crop-map-title">
+      <h2 id="crop-map-title">The Predicted Geographical Distribution of Crop Groups (CSI <span class="csi-version">2.0</span>)</h2>
       <div class="csi-map-panel">
-        <img src="images/csi2-pre1500-crop-groups.png" width="4320" height="1800"
-             alt="Predicted crop groups before 1500. Grains predominate across much of Eurasia and North America, with roots and tubers prominent in tropical South America and parts of Africa.">
+        <div class="csi-map-pair">
+          <figure>
+            <figcaption>Pre-1500 Era</figcaption>
+            <img src="images/csi2-pre1500-crop-groups.png" width="4320" height="1800"
+                 alt="Grains predominate across much of Eurasia and North America, with roots and tubers prominent in tropical South America and parts of Africa.">
+          </figure>
+          <figure>
+            <figcaption>Post-1500 Era</figcaption>
+            <img src="images/csi2-post1500-crop-groups.png" width="4320" height="1800"
+                 alt="With the expanded crop set, grains predominate across more of North America, Africa and Australia. Roots and tubers remain prominent in parts of tropical South America and central Africa.">
+          </figure>
+        </div>
         <ul aria-label="Map legend">
           <li style="--crop: #BD7F2C">Grains</li>
           <li style="--crop: #984952">Roots and tubers</li>
@@ -148,7 +158,7 @@
           <li style="--crop: #6A5444">Other crops</li>
         </ul>
       </div>
-    </figure>
+    </section>
   </div>
 </main>
 
