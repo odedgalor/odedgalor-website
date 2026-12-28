@@ -81,6 +81,11 @@ nav {
 .dropdown a:last-child { border-bottom: none; }
 .dropdown a:hover { background: #22303f; text-decoration: none; }
 
+/* Keep the rightmost menu's dropdown on screen */
+@media (min-width: 769px) {
+  .nav-item:last-child .dropdown { left: auto; right: 0; transform: none; }
+}
+
 /* ─── Home Page ─── */
 .home {
   padding-top: 60px;
