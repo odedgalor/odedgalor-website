@@ -41,6 +41,12 @@
       </div>
     </div>
     <div class="nav-item">
+      <a class="nav-link" href="data-csi.html">Data</a>
+      <div class="dropdown">
+        <a href="data-csi.html">Caloric Suitability Index (CSI 2.0)</a>
+      </div>
+    </div>
+    <div class="nav-item">
       <a class="nav-link" href="#">Lectures</a>
       <div class="dropdown">
         <a href="lectures-named.html">Named Lectures</a>
@@ -68,26 +74,54 @@
         <a href="media-book-of-the-year.html">Notable Book Selections</a>
       </div>
     </div>
-    <div class="nav-item">
-      <a class="nav-link" href="#">Data</a>
-      <div class="dropdown">
-        <a href="data-csi.html">Caloric Suitability Index (CSI 2.0)</a>
-      </div>
-    </div>
   </div>
 </nav>
 
-<main class="page">
-  <h1 class="page-title">Caloric Suitability Index (CSI 2.0)</h1>
+<main class="page csi">
+  <header>
+    <h1>The Agricultural Productivity of Land</h1>
+    <p class="csi-name">The Caloric Suitability Index <span>(CSI 2.0)</span></p>
+    <p class="csi-authors">Oded Galor and Ömer Özak</p>
+  </header>
 
-  <ul class="paper-list">
+  <p>How many people could the land in a given region sustain? CSI 2.0 measures the potential annual caloric yield of land under rain-fed, low-input cultivation. It accounts for the time required for crops to attain mature yields, the edible fraction of the harvest and the deterioration of crops between harvest and consumption.</p>
 
-    <li class="paper-item">
-      <p class="paper-title">Coming soon</p>
-      <p class="paper-meta">The CSI 2.0 data will be released by January 1, 2027.</p>
-    </li>
+  <section aria-labelledby="csi-downloads">
+    <h2 id="csi-downloads">Data downloads</h2>
+    <p id="csi-release">The six datasets will be available here by <time datetime="2027-01-01">January 1, 2027</time>.</p>
+    <table aria-labelledby="csi-downloads" aria-describedby="csi-release">
+      <thead>
+        <tr>
+          <th scope="col">Potential caloric yield</th>
+          <th scope="col">Grid cells <span>(5′ × 5′)</span></th>
+          <th scope="col">Countries</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">Pre-1500<span>Crops available in each region before the Columbian Exchange.</span></th>
+          <td><button type="button" disabled aria-label="Pre-1500, grid cells, GeoTIFF · CSV, coming soon">Coming soon</button><span>GeoTIFF · CSV</span></td>
+          <td><button type="button" disabled aria-label="Pre-1500, countries, Stata · CSV · Excel, coming soon">Coming soon</button><span>Stata · CSV · Excel</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Post-1500<span>The expanded set of crops following the Columbian Exchange.</span></th>
+          <td><button type="button" disabled aria-label="Post-1500, grid cells, GeoTIFF · CSV, coming soon">Coming soon</button><span>GeoTIFF · CSV</span></td>
+          <td><button type="button" disabled aria-label="Post-1500, countries, Stata · CSV · Excel, coming soon">Coming soon</button><span>Stata · CSV · Excel</span></td>
+        </tr>
+        <tr>
+          <th scope="row">Change in yield<span>Post-1500 yield minus pre-1500 yield, holding agro-climatic conditions constant.</span></th>
+          <td><button type="button" disabled aria-label="Change in yield, grid cells, GeoTIFF · CSV, coming soon">Coming soon</button><span>GeoTIFF · CSV</span></td>
+          <td><button type="button" disabled aria-label="Change in yield, countries, Stata · CSV · Excel, coming soon">Coming soon</button><span>Stata · CSV · Excel</span></td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
 
-  </ul>
+  <section aria-labelledby="csi-units">
+    <h2 id="csi-units">Interpreting the data</h2>
+    <p>Each grid cell records the highest potential caloric yield attainable among the crops available for cultivation there. Country values are area-weighted averages across all land cells, including those with zero yield.</p>
+    <p>All three measures are expressed in thousands of kilocalories per hectare per year. A change of 250, for instance, represents a potential gain of 250,000 kilocalories per hectare per year from access to a wider range of crops.</p>
+  </section>
 </main>
 
 <footer><p>&copy; 2026 Oded Galor</p></footer>

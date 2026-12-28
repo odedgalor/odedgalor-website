@@ -720,3 +720,34 @@ footer a:hover { color: #C0BAB0; }
   .home-press { padding: 1rem 1.2rem; grid-template-columns: 1fr; }
   .journey-layout { grid-template-columns: 1fr; }
 }
+
+/* Caloric Suitability Index */
+.csi { max-width: 1040px; padding-top: 6.6rem; font-size: 1.24rem; line-height: 1.45; }
+.csi header { border-bottom: 1px solid #5e6d7a; padding-bottom: 1.4rem; margin-bottom: 1.45rem; }
+.csi h1, .csi h2, .csi-name { color: #f4f1ea; font-weight: 400; line-height: 1.15; }
+.csi h1 { font-size: clamp(2.1rem, 4.3vw, 3.25rem); }
+.csi-name { font-size: clamp(1.55rem, 3vw, 2rem); margin-top: .45rem; }
+.csi-name span, .dropdown a[href="data-csi.html"] { white-space: nowrap; font-variant-numeric: lining-nums; }
+.csi-authors { margin-top: .9rem; font-style: italic; }
+.csi h2 { font-size: 1.85rem; margin: 2rem 0 .5rem; }
+.csi p + p:not(.csi-authors) { margin-top: .6rem; }
+.csi time { font-weight: 600; }
+.csi table { width: 100%; border-collapse: collapse; table-layout: fixed; margin-top: 1.15rem; text-align: center; }
+.csi th, .csi td { border-bottom: 1px solid #5e6d7a; padding: .95rem .6rem; }
+.csi th { font-weight: 600; line-height: 1.25; }
+.csi th:first-child { width: 44%; text-align: left; padding-left: 0; }
+.csi thead { color: #f4f1ea; border-top: 1px solid #5e6d7a; }
+.csi thead span { white-space: nowrap; }
+.csi tbody span { display: block; margin-top: .32rem; color: #d1dbe3; font-size: 1.04rem; font-weight: 400; }
+.csi button:disabled { font: inherit; font-size: 1.03rem; color: #d1dbe3; opacity: 1; border: 1px solid #768795; background: transparent; border-radius: 3px; padding: .25rem .85rem; }
+@media (min-width: 769px) and (max-width: 1090px) {
+  .nav-link { font-size: clamp(.9rem, 1.9vw, 1.1rem); padding: .85rem .55rem; letter-spacing: .01em; }
+}
+@media (max-width: 640px) {
+  .csi { font-size: 1.13rem; padding: 7rem 1rem 3rem; }
+  .csi th, .csi td { padding: .75rem .18rem; font-size: 1rem; }
+  .csi th:first-child { width: 39%; }
+  .csi thead span { display: block; }
+  .csi tbody span { font-size: .93rem; }
+  .csi button:disabled { font-size: .91rem; padding: .22rem .12rem; width: 100%; }
+}
