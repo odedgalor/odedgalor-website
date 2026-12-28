@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Caloric Suitability Index (CSI 2.0) – Oded Galor</title>
-  <link rel="stylesheet" href="css/style.css?v=20261228-4">
+  <link rel="stylesheet" href="css/style.css?v=20261228-5">
   <link rel="icon" href="favicon.png" type="image/png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KFW7MLCSVQ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-KFW7MLCSVQ");</script>
@@ -97,17 +97,17 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row">Pre-1500<span>Crops available in each region before the Columbian Exchange.</span></th>
+            <th scope="row">Pre-1500<span>Highest potential caloric yield attainable among native crops available for cultivation in the cell and suited to its agro-climatic conditions.</span></th>
             <td><button type="button" disabled aria-label="Pre-1500, grid cells, GeoTIFF · CSV, coming soon">Coming soon</button><span>GeoTIFF · CSV</span></td>
             <td><button type="button" disabled aria-label="Pre-1500, countries, Stata · CSV · Excel, coming soon">Coming soon</button><span>Stata · CSV · Excel</span></td>
           </tr>
           <tr>
-            <th scope="row">Post-1500<span>The expanded set of crops following the Columbian Exchange.</span></th>
+            <th scope="row">Post-1500<span>Highest potential caloric yield attainable in the cell among crops from around the world available for cultivation after the Columbian Exchange.</span></th>
             <td><button type="button" disabled aria-label="Post-1500, grid cells, GeoTIFF · CSV, coming soon">Coming soon</button><span>GeoTIFF · CSV</span></td>
             <td><button type="button" disabled aria-label="Post-1500, countries, Stata · CSV · Excel, coming soon">Coming soon</button><span>Stata · CSV · Excel</span></td>
           </tr>
           <tr>
-            <th scope="row">Change in yield<span>Post-1500 yield minus pre-1500 yield, holding agro-climatic conditions constant.</span></th>
+            <th scope="row">Change in yield <span class="csi-change-context">in the course of the Columbian Exchange</span><span>Post-1500 yield minus pre-1500 yield.</span></th>
             <td><button type="button" disabled aria-label="Change in yield, grid cells, GeoTIFF · CSV, coming soon">Coming soon</button><span>GeoTIFF · CSV</span></td>
             <td><button type="button" disabled aria-label="Change in yield, countries, Stata · CSV · Excel, coming soon">Coming soon</button><span>Stata · CSV · Excel</span></td>
           </tr>
@@ -126,8 +126,8 @@
     <section class="csi-credit" aria-labelledby="csi-units">
       <h2 id="csi-units">Interpreting the data</h2>
       <ul>
-        <li><strong>CSI for a grid cell</strong> records the highest potential caloric yield attainable among the crops available for cultivation in the cell and suited to its agro-climatic conditions.</li>
-        <li><strong>CSI for a country</strong> is the area-weighted average of the CSI values of all land cells within the country, including those with zero yield.</li>
+        <li><strong>CSI for a Grid Cell:</strong> The highest potential caloric yield attainable among the crops available for cultivation in the cell and suited to its agro-climatic conditions.</li>
+        <li><strong>CSI for a Country:</strong> The area-weighted average of the CSI values of all land cells within the country, including those with zero yield.</li>
         <li>All three measures are expressed in thousands of kilocalories per hectare per year.</li>
       </ul>
       <!-- Activate the citation with the final paper URL only upon release. -->
