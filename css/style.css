@@ -769,3 +769,14 @@ footer a:hover { color: #C0BAB0; }
   .csi tbody th span { font-size: .9rem; overflow-wrap: anywhere; }
   .csi button:disabled { font-size: .91rem; padding: .22rem .12rem; width: 100%; }
 }
+
+.csi-map { margin: 2.4rem 0 0; }
+.csi-map figcaption { color: #f4f1ea; font-size: clamp(1.35rem, 2.2vw, 1.65rem); line-height: 1.25; margin-bottom: 1rem; }
+.csi-map-panel { background: #fff; color: #243341; padding: 1.4% 1.4% 2%; }
+.csi-map img { display: block; width: 100%; height: auto; }
+.csi-map ul { list-style: none; display: grid; grid-template-columns: repeat(3, auto); justify-content: space-around; gap: .35rem 1rem; margin: .6rem 0 0; font-size: 1.1rem; font-weight: 600; }
+.csi-map li { display: flex; align-items: center; line-height: 1.25; }
+.csi-map li::before { content: ""; background: var(--crop); width: .86em; height: .86em; flex: none; margin-right: .5em; }
+@media (max-width: 640px) {
+  .csi-map ul { grid-template-columns: repeat(2, 1fr); margin: .6rem .45rem; font-size: .94rem; gap: .45rem; }
+}
