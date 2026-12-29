@@ -8,6 +8,18 @@
   <link rel="icon" href="favicon.png" type="image/png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KFW7MLCSVQ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-KFW7MLCSVQ");</script>
+  <style>
+    .csi-map ul[aria-label="Map legend"] { font-size: .95rem; }
+    .csi-map ul[aria-label="Map legend"] li::before {
+      width: 1rem;
+      height: 1rem;
+      outline: 1px solid rgba(244, 241, 234, .75);
+    }
+    @media (max-width: 900px) {
+      .csi-map ul[aria-label="Map legend"] { grid-template-columns: repeat(2, minmax(0, 1fr)); font-size: .85rem; }
+      .csi-map ul[aria-label="Map legend"] li::before { width: .9rem; height: .9rem; }
+    }
+  </style>
 </head>
 <body>
 
