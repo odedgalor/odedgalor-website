@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Caloric Suitability Index (CSI 2.0) – Oded Galor</title>
-  <link rel="stylesheet" href="css/style.css?v=20261228-11">
+  <link rel="stylesheet" href="css/style.css?v=20261229-1">
   <link rel="icon" href="favicon.png" type="image/png">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KFW7MLCSVQ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-KFW7MLCSVQ");</script>
@@ -109,28 +109,30 @@
         <tbody>
           <tr>
             <th scope="row">Pre-1500<span>Highest potential caloric yield attainable among native crops available for cultivation in the cell and suited to its agro-climatic conditions.</span></th>
-            <td><button type="button" disabled aria-label="Pre-1500, grid cells, GeoTIFF · CSV, release date: January 1, 2027">release date: <time datetime="2027-01-01">1/1/27</time></button><span>GeoTIFF · CSV</span></td>
-            <td><button type="button" disabled aria-label="Pre-1500, countries, Stata · CSV · Excel, release date: January 1, 2027">release date: <time datetime="2027-01-01">1/1/27</time></button><span>Stata · CSV · Excel</span></td>
+            <td><button type="button" class="csi-download" data-file="csi2_pre1500_grid.zip" data-count="3" data-hash="bd22bdd4b5a37a8f35793804709bd610a3a3af66a81d8ab80733f46f97dfea07" aria-label="Download Pre-1500, grid cells, GeoTIFF · CSV (ZIP)">Download</button><span>GeoTIFF · CSV</span></td>
+            <td><a class="csi-download" href="data/csi2/csi2_pre1500_countries.zip" download aria-label="Download Pre-1500, countries, Stata · CSV · Excel (ZIP)">Download</a><span>Stata · CSV · Excel</span></td>
           </tr>
           <tr>
             <th scope="row">Post-1500<span>Highest potential caloric yield attainable in the cell among crops from around the world available for cultivation after the Columbian Exchange.</span></th>
-            <td><button type="button" disabled aria-label="Post-1500, grid cells, GeoTIFF · CSV, release date: January 1, 2027">release date: <time datetime="2027-01-01">1/1/27</time></button><span>GeoTIFF · CSV</span></td>
-            <td><button type="button" disabled aria-label="Post-1500, countries, Stata · CSV · Excel, release date: January 1, 2027">release date: <time datetime="2027-01-01">1/1/27</time></button><span>Stata · CSV · Excel</span></td>
+            <td><button type="button" class="csi-download" data-file="csi2_post1500_grid.zip" data-count="3" data-hash="df56ab03f85f595d0948c97b2e8871a23085ce86f8badb7e11f3cbb7b6696803" aria-label="Download Post-1500, grid cells, GeoTIFF · CSV (ZIP)">Download</button><span>GeoTIFF · CSV</span></td>
+            <td><a class="csi-download" href="data/csi2/csi2_post1500_countries.zip" download aria-label="Download Post-1500, countries, Stata · CSV · Excel (ZIP)">Download</a><span>Stata · CSV · Excel</span></td>
           </tr>
           <tr>
             <th scope="row">Change in yield <span class="csi-change-context">in the course of the Columbian Exchange</span><span>Caloric change from the Pre 1500 to the Post 1500 era</span></th>
-            <td><button type="button" disabled aria-label="Change in yield, grid cells, GeoTIFF · CSV, release date: January 1, 2027">release date: <time datetime="2027-01-01">1/1/27</time></button><span>GeoTIFF · CSV</span></td>
-            <td><button type="button" disabled aria-label="Change in yield, countries, Stata · CSV · Excel, release date: January 1, 2027">release date: <time datetime="2027-01-01">1/1/27</time></button><span>Stata · CSV · Excel</span></td>
+            <td><button type="button" class="csi-download" data-file="csi2_change_grid.zip" data-count="2" data-hash="bbaa4e38dee1fc140fb7e6c5489c27d1254c7dd1998fbb01fd5a2e243a699548" aria-label="Download Change in yield, grid cells, GeoTIFF · CSV (ZIP)">Download</button><span>GeoTIFF · CSV</span></td>
+            <td><a class="csi-download" href="data/csi2/csi2_change_countries.zip" download aria-label="Download Change in yield, countries, Stata · CSV · Excel (ZIP)">Download</a><span>Stata · CSV · Excel</span></td>
           </tr>
         </tbody>
       </table>
+      <noscript>Enable JavaScript to download the grid files.</noscript>
+      <div id="download-status" role="status"></div>
     </section>
 
     <section class="csi-credit" aria-labelledby="csi-credit">
       <p id="csi-credit">Credit for the use of the data should be granted to:</p>
       <ul>
         <li>Galor, Oded, and Ömer Özak. 2016. <a href="https://doi.org/10.1257/aer.20150020">“The Agricultural Origins of Time Preference.”</a> <em>American Economic Review</em> 106(10), 3064–3103.</li>
-        <li>Galor, Oded, and Ömer Özak. 2027. “The Agricultural Productivity of Land: The Caloric Suitability Index (CSI <span class="csi-version">2.0</span>).”</li>
+        <li>Galor, Oded, and Ömer Özak. 2026. <a href="data/csi2/CSI_2_R81.pdf">“The Agricultural Productivity of Land: The Caloric Suitability Index (CSI <span class="csi-version">2.0</span>).”</a></li>
       </ul>
     </section>
 
@@ -165,12 +167,12 @@
         <li><strong>CSI for a Country:</strong> The area-weighted average of caloric suitability across all land cells within the country, including those with zero yield, thereby accounting for both the extent of agriculturally suitable land and its potential productivity.</li>
         <li>All three measures are expressed in thousands of kilocalories per hectare per year.</li>
       </ul>
-      <!-- Activate the citation with the final paper URL only upon release. -->
-      <p class="csi-summary" style="text-align: justify;">As described in <a aria-disabled="true"><u>Galor and Özak (2027)</u></a>, the Augmented Caloric Suitability Index (CSI <span class="csi-version">2.0</span>) nests, as special cases, the original Caloric Suitability Index (CSI <span class="csi-version">1.0</span>) and its water-adjusted counterpart (CSI-WA). CSI <span class="csi-version">2.0</span> substantially improves upon CSI <span class="csi-version">1.0</span> in accounting for the historical composition of agriculture, reproducing the aggregate worldwide share of each of the three principal crop groups to within approximately one percentage point. In sharp contrast, the water-adjusted CSI-WA generates a grossly counterfactual geographical distribution of crops, identifying onions and carrots as the world’s dominant crops prior to the Columbian Exchange.</p>
+      <p class="csi-summary" style="text-align: justify;">As described in <a href="data/csi2/CSI_2_R81.pdf"><u>Galor and Özak (2026)</u></a>, the Augmented Caloric Suitability Index (CSI <span class="csi-version">2.0</span>) nests, as special cases, the original Caloric Suitability Index (CSI <span class="csi-version">1.0</span>) and its water-adjusted counterpart (CSI-WA). CSI <span class="csi-version">2.0</span> substantially improves upon CSI <span class="csi-version">1.0</span> in accounting for the historical composition of agriculture, reproducing the aggregate worldwide share of each of the three principal crop groups to within approximately one percentage point. In sharp contrast, the water-adjusted CSI-WA generates a grossly counterfactual geographical distribution of crops, identifying onions and carrots as the world’s dominant crops prior to the Columbian Exchange.</p>
     </section>
   </div>
 </main>
 
 <footer><p>&copy; 2026 Oded Galor</p></footer>
+<script src="data/csi2/download.js"></script>
 </body>
 </html>
