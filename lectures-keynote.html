@@ -9,20 +9,14 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-KFW7MLCSVQ"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-KFW7MLCSVQ");</script>
   <style>
-    .lecture-table :is(th, td):last-child {
-      width: 9rem;
-      white-space: nowrap;
-    }
-    @media (max-width: 768px) {
+    .keynote-scroll { overflow-x: auto; }
+    .lecture-table :is(th, td) { white-space: nowrap; }
+    .lecture-table :is(th, td):last-child { width: 9rem; }
+    @media (max-width: 1024px) {
+      .page { padding-inline: 1.2rem; }
+      .lecture-table { font-size: clamp(0.85rem, 1.6vw, 0.97rem); }
+      .lecture-table :is(th, td) { padding-inline: 0.5rem; }
       .lecture-table :is(th, td):last-child { width: 1%; }
-    }
-    @media (max-width: 600px) {
-      .lecture-table :is(th, td) {
-        padding-inline: 0.3rem;
-      }
-      .lecture-table :is(th, td):not(:last-child) {
-        overflow-wrap: anywhere;
-      }
     }
   </style>
 </head>
@@ -97,6 +91,7 @@
 <main class="page">
   <h1 class="page-title">Keynote Lectures</h1>
 
+  <div class="keynote-scroll" role="region" aria-label="Keynote lectures" tabindex="0">
   <table class="lecture-table">
     <thead>
       <tr>
@@ -303,6 +298,7 @@
       </tr>
     </tbody>
   </table>
+  </div>
 </main>
 
 <footer><p>&copy; 2026 Oded Galor</p></footer>
